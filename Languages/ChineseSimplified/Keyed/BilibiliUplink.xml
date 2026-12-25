@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <NBU_SettingsCategory>冰龙可以偷看b站！</NBU_SettingsCategory>
+  <NBU_SettingsCategory>冰龙当然可以，看b站！</NBU_SettingsCategory>
   <NBU_Enabled>启用上行链路哔哩哔哩页面</NBU_Enabled>
   <NBU_EnabledTip>控制是否在涅瓦莲上行链路终端中显示哔哩哔哩分页。</NBU_EnabledTip>
   <NBU_UplinkTabLabel>哔哩哔哩</NBU_UplinkTabLabel>
