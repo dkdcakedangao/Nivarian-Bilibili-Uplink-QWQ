@@ -1,0 +1,13 @@
+/.idea/
+**/bin/
+**/obj/
+Source/.vs/
+*.user
+*.suo
+/log.txt
+/Source/Tests/
+
+# Generated build metadata, including copies outside obj/bin.
+/Source/**/*.AssemblyAttributes.cs
+/Source/**/*.AssemblyInfo.cs
+/Source/**/*.GlobalUsings.g.cs

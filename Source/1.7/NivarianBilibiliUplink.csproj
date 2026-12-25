@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>NivarianBilibiliUplink</AssemblyName>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <DefineConstants>$(DefineConstants);RIMWORLD_17</DefineConstants>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <RimWorldDir Condition="'$(RimWorldDir)' == ''">$(RIMWORLD_DIR)</RimWorldDir>
+    <RimWorldDir Condition="'$(RimWorldDir)' == ''">E:/steam/steamapps/common/RimWorld</RimWorldDir>
+    <NivarianDir Condition="'$(NivarianDir)' == ''">$(MSBuildProjectDirectory)/../../../Nivarian Race</NivarianDir>
+    <HarmonyAssemblyPath Condition="'$(HarmonyAssemblyPath)' == ''">$(HARMONY_ASSEMBLY_PATH)</HarmonyAssemblyPath>
+    <HarmonyAssemblyPath Condition="'$(HarmonyAssemblyPath)' == ''">E:/steam/steamapps/workshop/content/294100/2009463077/1.7/Assemblies/0Harmony.dll</HarmonyAssemblyPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Core/*.cs" />
+    <Compile Include="../Auth/*.cs" />
+    <Compile Include="../Bilibili/*.cs" />
+    <Compile Include="../Streaming/*.cs" />
+    <Compile Include="../Playback/*.cs" />
+    <Reference Include="Assembly-CSharp" HintPath="$(RimWorldDir)/Assembly-CSharp.dll" Private="false" />
+    <Reference Include="UnityStubs" HintPath="$(RimWorldDir)/UnityStubs.dll" Private="false" />
+    <Reference Include="Waylith" HintPath="$(RimWorldDir)/Waylith.dll" Private="false" />
+    <Reference Include="Waylith.UnityCompat" HintPath="$(RimWorldDir)/Waylith.UnityCompat.dll" Private="false" />
+    <Reference Include="Waylith.VideoDecode" HintPath="$(RimWorldDir)/Waylith.VideoDecode.dll" Private="false" />
+    <Reference Include="System.Security.Cryptography.ProtectedData" HintPath="$(RimWorldDir)/System.Security.Cryptography.ProtectedData.dll" Private="false" />
+  </ItemGroup>
+  <Target Name="ValidateGameReferences" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(RimWorldDir)/Assembly-CSharp.dll')" Text="Set RimWorldDir to the RimWorld 1.7 installation directory." />
+  </Target>
+  <Target Name="BuildHostAdapter" AfterTargets="Build">
+    <MSBuild Projects="Host/NivarianBilibiliUplink.Host.csproj" Targets="Restore;Build" Properties="Configuration=$(Configuration);MainAssemblyPath=$(TargetPath);RimWorldDir=$(RimWorldDir);NivarianDir=$(NivarianDir);HarmonyAssemblyPath=$(HarmonyAssemblyPath)" />
+  </Target>
+  <Target Name="PublishModAssembly" AfterTargets="BuildHostAdapter" Condition="'$(Configuration)' == 'Release'">
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(MSBuildProjectDirectory)/../../1.7/Assemblies" />
+  </Target>
+</Project>

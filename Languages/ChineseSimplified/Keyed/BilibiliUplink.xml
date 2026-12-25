@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NBU_SettingsCategory>涅瓦莲当然可以偷看B站</NBU_SettingsCategory>
+  <NBU_Enabled>启用上行链路哔哩哔哩页面</NBU_Enabled>
+  <NBU_EnabledTip>控制是否在涅瓦莲上行链路终端中显示哔哩哔哩分页。</NBU_EnabledTip>
+  <NBU_UplinkTabLabel>哔哩哔哩</NBU_UplinkTabLabel>
+  <NBU_TabUnavailable>哔哩哔哩页面绘制异常，已暂停显示。</NBU_TabUnavailable>
+  <NBU_HostUnavailable>本体上行链路适配接入失败：{0}</NBU_HostUnavailable>
+  <NBU_UrlPlaceholder>输入 B 站视频/番剧(ep/ss)、b23.tv 短链或 YouTube 链接...</NBU_UrlPlaceholder>
+  <NBU_BtnPaste>粘贴</NBU_BtnPaste>
+  <NBU_BtnParse>解析</NBU_BtnParse>
+  <NBU_BtnCancel>取消</NBU_BtnCancel>
+  <NBU_BtnPlay>播放</NBU_BtnPlay>
+  <NBU_BtnPause>暂停</NBU_BtnPause>
+  <NBU_BtnStop>停止</NBU_BtnStop>
+  <NBU_BtnSound>音量</NBU_BtnSound>
+  <NBU_BtnMuted>静音</NBU_BtnMuted>
+  <NBU_BtnQuality>清晰度</NBU_BtnQuality>
+  <NBU_PageSelector>分P {0}/{1}</NBU_PageSelector>
+  <NBU_StateResolving>正在解析 B 站视频信息...</NBU_StateResolving>
+  <NBU_StateDownloading>正在缓冲 MP4 视频流...</NBU_StateDownloading>
+  <NBU_StateDownloadingFirstSlice>正在缓冲视频首片，即将开播...</NBU_StateDownloadingFirstSlice>
+  <NBU_StateBuffering>正在缓冲 ({0}%)...</NBU_StateBuffering>
+  <NBU_StateBufferingShort>缓冲中 {0}%</NBU_StateBufferingShort>
+  <NBU_StatePreparing>正在初始化 1.7 视频解码器...</NBU_StatePreparing>
+  <NBU_StatePaused>已暂停</NBU_StatePaused>
+  <NBU_StateSwitchingQuality>正在切换清晰度 ({0}%)...</NBU_StateSwitchingQuality>
+  <NBU_SwitchQualityFailed>切换清晰度失败：{0}</NBU_SwitchQualityFailed>
+  <NBU_IdleHint>上行链路媒体终端就绪</NBU_IdleHint>
+  <NBU_IdleSubHint>粘贴 B 站视频/番剧(ep/ss)、b23.tv 或 YouTube 链接后点击“解析”</NBU_IdleSubHint>
+  <NBU_ErrorPrefix>加载失败：{0}</NBU_ErrorPrefix>
+  <NBU_UnknownError>未知错误</NBU_UnknownError>
+  <NBU_PipExpandTip>打开上行链路哔哩哔哩页面</NBU_PipExpandTip>
+  <NBU_PipCloseTip>停止播放并关闭小窗口</NBU_PipCloseTip>
+  <NBU_PipScaleLabel>悬浮小窗口大小倍率：{0}x（{1} × {2}）</NBU_PipScaleLabel>
+  <NBU_PipScaleReset>重置 1.00x</NBU_PipScaleReset>
+  <NBU_AuthStatusLoggedIn>已登录</NBU_AuthStatusLoggedIn>
+  <NBU_AuthStatusLoggedOut>未登录</NBU_AuthStatusLoggedOut>
+  <NBU_AuthBadgeLoggedInTip>当前已登录 B 站账号（点击打开 Mod 选项进行登出或重新登录）</NBU_AuthBadgeLoggedInTip>
+  <NBU_AuthBadgeLoggedOutTip>当前未登录 B 站账号（点击打开 Mod 选项进行扫码登录以解锁更高清晰度）</NBU_AuthBadgeLoggedOutTip>
+  <NBU_SettingsAuthHeader>B 站账号登录状态：{0}</NBU_SettingsAuthHeader>
+  <NBU_SettingsAuthSecurityDesc>安全说明：登录凭证采用 Windows DPAPI 本机当前用户级加密，独立保存于系统本地用户目录（%LOCALAPPDATA%），绝不随模组文件夹移动，不写入存档、明文设置或日志。</NBU_SettingsAuthSecurityDesc>
+  <NBU_BtnLoginQr>扫码登录 B 站</NBU_BtnLoginQr>
+  <NBU_BtnReloginQr>重新扫码登录</NBU_BtnReloginQr>
+  <NBU_BtnLogout>退出登录并清除凭证</NBU_BtnLogout>
+  <NBU_BtnLoggingOut>正在退出登录...</NBU_BtnLoggingOut>
+  <NBU_DisclaimerTitle>重要风险提示与免责声明</NBU_DisclaimerTitle>
+  <NBU_DisclaimerBody>本模组为非官方第三方 RimWorld 扩展，并非哔哩哔哩（Bilibili）官方客户端。
+
+使用扫码登录功能可能触发平台风控，导致以下风险：
+1. 账号被强制登出或登录状态频繁失效；
+2. 账号相关数据异常或接口受限；
+3. 极端情况下，可能导致您的 B 站账号被限制功能甚至封禁。
+
+安全承诺：
+- 本模组绝不接触或存储您的账号密码；
+- 登录后获取的会话凭证仅使用 Windows DPAPI 加密独立保存在本机当前用户目录，不会随模组文件夹复制/打包移动，也不会写入游戏存档、明文配置文件或运行日志；
+- 二维码由本机离线生成，绝不上传至任何第三方网站。
+
+点击下方确认即表示您已充分知晓上述全部风险并同意自行承担一切后果。</NBU_DisclaimerBody>
+  <NBU_DisclaimerConfirm>我已知晓风险，生成二维码</NBU_DisclaimerConfirm>
+  <NBU_QrLoginTitle>B 站官方扫码登录</NBU_QrLoginTitle>
+  <NBU_QrGenerating>正在生成一次性登录二维码...</NBU_QrGenerating>
+  <NBU_QrWaitingScan>请使用手机哔哩哔哩客户端扫描上方二维码（剩余 {0} 秒）</NBU_QrWaitingScan>
+  <NBU_QrScannedConfirm>已扫码！请在手机端点击确认登录（剩余 {0} 秒）</NBU_QrScannedConfirm>
+  <NBU_QrExpiredBox>二维码已过期</NBU_QrExpiredBox>
+  <NBU_QrExpiredTip>二维码已超时失效。请关闭此窗口并在 Mod 选项中重新点击登录。</NBU_QrExpiredTip>
+  <NBU_QrErrorBox>获取失败</NBU_QrErrorBox>
+  <NBU_QrErrorTip>登录失败：{0}</NBU_QrErrorTip>
+  <NBU_QrLoginSuccess>登录成功！</NBU_QrLoginSuccess>
+  <NBU_QrLoginSuccessToast>B 站扫码登录成功，凭证已本机加密保存。</NBU_QrLoginSuccessToast>
+  <NBU_QrSecurityNote>本机离线生码 · 凭证经 DPAPI 加密存本机用户目录 · 不随模组移动</NBU_QrSecurityNote>
+  <NBU_BangumiPreviewNotice>当前为番剧试看片段（正片需登录大会员账号）</NBU_BangumiPreviewNotice>
+  <NBU_YtDlpHeader>YouTube 解析引擎：{0}</NBU_YtDlpHeader>
+  <NBU_YtDlpStatusReady>已检测到本机 yt-dlp（优先使用）</NBU_YtDlpStatusReady>
+  <NBU_YtDlpStatusBuiltin>未配置 yt-dlp（使用内置 Innertube 直连）</NBU_YtDlpStatusBuiltin>
+  <NBU_YtDlpDesc>可选：填写本机 yt-dlp.exe 完整路径（留空将自动检测系统 PATH）；配置后可大幅提升 YouTube 防 403 稳定性。</NBU_YtDlpDesc>
+  <NBU_BtnClear>清空</NBU_BtnClear>
+</LanguageData>

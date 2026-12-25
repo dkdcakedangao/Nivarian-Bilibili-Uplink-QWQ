@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NBU_SettingsCategory>Of Course Nivarians Can Peek at Bilibili</NBU_SettingsCategory>
+  <NBU_Enabled>Enable Bilibili Uplink tab</NBU_Enabled>
+  <NBU_EnabledTip>Show or hide the Bilibili tab in the Nivarian Uplink terminal.</NBU_EnabledTip>
+  <NBU_UplinkTabLabel>Bilibili</NBU_UplinkTabLabel>
+  <NBU_TabUnavailable>Bilibili tab encountered an error and has been disabled.</NBU_TabUnavailable>
+  <NBU_HostUnavailable>Failed to bind Nivarian Uplink host adapter: {0}</NBU_HostUnavailable>
+  <NBU_UrlPlaceholder>Enter Bilibili video/bangumi (ep/ss), b23.tv, or YouTube URL...</NBU_UrlPlaceholder>
+  <NBU_BtnPaste>Paste</NBU_BtnPaste>
+  <NBU_BtnParse>Load</NBU_BtnParse>
+  <NBU_BtnCancel>Cancel</NBU_BtnCancel>
+  <NBU_BtnPlay>Play</NBU_BtnPlay>
+  <NBU_BtnPause>Pause</NBU_BtnPause>
+  <NBU_BtnStop>Stop</NBU_BtnStop>
+  <NBU_BtnSound>Sound</NBU_BtnSound>
+  <NBU_BtnMuted>Muted</NBU_BtnMuted>
+  <NBU_BtnQuality>Quality</NBU_BtnQuality>
+  <NBU_PageSelector>P{0}/{1}</NBU_PageSelector>
+  <NBU_StateResolving>Resolving Bilibili video metadata...</NBU_StateResolving>
+  <NBU_StateDownloading>Buffering MP4 stream...</NBU_StateDownloading>
+  <NBU_StateDownloadingFirstSlice>Buffering initial segment...</NBU_StateDownloadingFirstSlice>
+  <NBU_StateBuffering>Buffering ({0}%)...</NBU_StateBuffering>
+  <NBU_StateBufferingShort>Buffering {0}%</NBU_StateBufferingShort>
+  <NBU_StatePreparing>Initializing 1.7 video decoder...</NBU_StatePreparing>
+  <NBU_StatePaused>Paused</NBU_StatePaused>
+  <NBU_StateSwitchingQuality>Switching quality ({0}%)...</NBU_StateSwitchingQuality>
+  <NBU_SwitchQualityFailed>Quality switch failed: {0}</NBU_SwitchQualityFailed>
+  <NBU_IdleHint>Uplink Media Terminal Ready</NBU_IdleHint>
+  <NBU_IdleSubHint>Paste a Bilibili video/bangumi, b23.tv, or YouTube URL and click Load</NBU_IdleSubHint>
+  <NBU_ErrorPrefix>Load failed: {0}</NBU_ErrorPrefix>
+  <NBU_UnknownError>Unknown error</NBU_UnknownError>
+  <NBU_PipExpandTip>Open Bilibili tab in Uplink</NBU_PipExpandTip>
+  <NBU_PipCloseTip>Stop playback and close mini-player</NBU_PipCloseTip>
+  <NBU_PipScaleLabel>Mini-player size scale: {0}x ({1} x {2})</NBU_PipScaleLabel>
+  <NBU_PipScaleReset>Reset 1.00x</NBU_PipScaleReset>
+  <NBU_AuthStatusLoggedIn>Logged In</NBU_AuthStatusLoggedIn>
+  <NBU_AuthStatusLoggedOut>Logged Out</NBU_AuthStatusLoggedOut>
+  <NBU_AuthBadgeLoggedInTip>Logged into Bilibili (click to open Mod Settings to log out or re-login)</NBU_AuthBadgeLoggedInTip>
+  <NBU_AuthBadgeLoggedOutTip>Not logged into Bilibili (click to open Mod Settings for QR login)</NBU_AuthBadgeLoggedOutTip>
+  <NBU_SettingsAuthHeader>Bilibili Account Status: {0}</NBU_SettingsAuthHeader>
+  <NBU_SettingsAuthSecurityDesc>Security: Session tokens are encrypted with Windows DPAPI (CurrentUser) and stored separately under %LOCALAPPDATA%. They never travel with the mod folder and are never saved in game saves, plaintext settings, or logs.</NBU_SettingsAuthSecurityDesc>
+  <NBU_BtnLoginQr>Login with QR Code</NBU_BtnLoginQr>
+  <NBU_BtnReloginQr>Re-login with QR</NBU_BtnReloginQr>
+  <NBU_BtnLogout>Log Out &amp; Wipe Credentials</NBU_BtnLogout>
+  <NBU_BtnLoggingOut>Logging out...</NBU_BtnLoggingOut>
+  <NBU_DisclaimerTitle>Important Risk Warning &amp; Disclaimer</NBU_DisclaimerTitle>
+  <NBU_DisclaimerBody>This mod is an unofficial third-party RimWorld add-on and is not affiliated with Bilibili.
+
+Using QR login may trigger platform anti-abuse checks and cause:
+1. Unexpected account logouts or frequent session invalidation;
+2. Account data errors or restricted API access;
+3. In extreme cases, account restrictions or suspension/ban.
+
+Security guarantees:
+- Your password is never touched or stored;
+- Session tokens are encrypted via Windows DPAPI under your local OS user profile, never stored inside the mod directory, save files, plaintext settings, or logs;
+- QR codes are generated 100% locally offline and never sent to third-party services.
+
+By confirming below, you acknowledge all risks and accept full responsibility.</NBU_DisclaimerBody>
+  <NBU_DisclaimerConfirm>I Understand, Generate QR</NBU_DisclaimerConfirm>
+  <NBU_QrLoginTitle>Bilibili Official QR Login</NBU_QrLoginTitle>
+  <NBU_QrGenerating>Generating one-time login QR code...</NBU_QrGenerating>
+  <NBU_QrWaitingScan>Scan the QR code with the Bilibili mobile app ({0}s remaining)</NBU_QrWaitingScan>
+  <NBU_QrScannedConfirm>Scanned! Please confirm on your phone ({0}s remaining)</NBU_QrScannedConfirm>
+  <NBU_QrExpiredBox>QR Expired</NBU_QrExpiredBox>
+  <NBU_QrExpiredTip>This QR code has expired. Close this dialog and click Login again in Mod Settings.</NBU_QrExpiredTip>
+  <NBU_QrErrorBox>Failed</NBU_QrErrorBox>
+  <NBU_QrErrorTip>Login failed: {0}</NBU_QrErrorTip>
+  <NBU_QrLoginSuccess>Login Succeeded!</NBU_QrLoginSuccess>
+  <NBU_QrLoginSuccessToast>Bilibili QR login succeeded. Session encrypted locally.</NBU_QrLoginSuccessToast>
+  <NBU_QrSecurityNote>Generated offline · DPAPI encrypted in local user profile · Never moves with mod</NBU_QrSecurityNote>
+  <NBU_BangumiPreviewNotice>Playing bangumi preview (VIP login may be required for full episode)</NBU_BangumiPreviewNotice>
+  <NBU_YtDlpHeader>YouTube Resolver: {0}</NBU_YtDlpHeader>
+  <NBU_YtDlpStatusReady>Local yt-dlp detected (preferred)</NBU_YtDlpStatusReady>
+  <NBU_YtDlpStatusBuiltin>Built-in Innertube fallback (no yt-dlp)</NBU_YtDlpStatusBuiltin>
+  <NBU_YtDlpDesc>Optional: full path to local yt-dlp.exe (leave blank to auto-detect PATH) for reliable YouTube playback.</NBU_YtDlpDesc>
+  <NBU_BtnClear>Clear</NBU_BtnClear>
+</LanguageData>
