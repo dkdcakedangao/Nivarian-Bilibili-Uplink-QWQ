@@ -7,7 +7,7 @@
 
 该模组为“涅瓦莲”种族的一个附属mod，旨在让你可以在上行链路可以偷看b站？
 你可以通过访问：
-[Github](https://github.com/dkdcakedangao/Nivarian-Bilibili-Uplink-QWQ)
+[Github]https://github.com/dkdcakedangao/Nivarian-Bilibili-Uplink-QWQ
 来获取该模组的所有开源代码。
 
 如果发现任何问题、或有任何意见、想法，都可以在涅瓦莲的官方qq群找到我，并向我提出。
